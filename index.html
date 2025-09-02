@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relasyon Alternatibo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 25px 20px;
+            background-color: #2c3e50;
+            color: white;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 18px 25px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        tr {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .point-number {
+            font-weight: bold;
+            color: #e74c3c;
+            font-size: 18px;
+        }
+
+        .description {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .action-icon {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-size: 18px;
+            margin-right: 15px;
+            transition: all 0.3s ease;
+        }
+
+        /* Visual Effects */
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073, 0 0 40px #e60073; }
+            to { box-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6; }
+        }
+
+        .hue-saturation {
+            filter: hue-rotate(90deg) saturate(150%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            th, td {
+                padding: 12px 15px;
+            }
+            
+            .description {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relasyon Alternatibo: Polygamy at Concubinage</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Punto</th>
+                    <th>Deskripsyon</th>
+                    <th>Aksyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-point="1">
+                    <td class="point-number">1</td>
+                    <td class="description">Pagtanggi sa Monogamiya - Ayaw na magpakasal sa isa lamang; nais na maging polygamo (may maraming partner).</td>
+                    <td><span class="action-icon">👤</span></td>
+                </tr>
+                
+                <tr data-point="2">
+                    <td class="point-number">2</td>
+                    <td class="description">Move On Mula sa Ex - Huwag na balikan ang ex-partner dahil may third party na; maghanap ng iba.</td>
+                    <td><span class="action-icon">↗️</span></td>
+                </tr>
+                
+                <tr data-point="3">
+                    <td class="point-number">3</td>
+                    <td class="description">Pagtutol sa Selos - Tinutukoy na ang selos (red flag) ay hindi katanggap-tanggap; hinahanap ang "green flag" tulad ng polygamy kung saan walang selos.</td>
+                    <td><span class="action-icon">❌</span></td>
+                </tr>
+                
+                <tr data-point="4">
+                    <td class="point-number">4</td>
+                    <td class="description">Pagkilala sa Alternatibo - Mayroon pang iba; huwag maghintay sa ex na gumawa ng desisyon.</td>
+                    <td><span class="action-icon">⚡</span></td>
+                </tr>
+                
+                <tr data-point="5">
+                    <td class="point-number">5</td>
+                    <td class="description">Pag-unlad sa Edad - Nais na mag-move on sa edad 30, na may layuning magkaroon ng maraming relasyon.</td>
+                    <td><span class="action-icon">🎂</span></td>
+                </tr>
+                
+                <tr data-point="6">
+                    <td class="point-number">6</td>
+                    <td class="description">Hindi na Balikin ang Ex - Kung bumalik ang ex para sa monogamiya, huwag na; mayroon na silang third party.</td>
+                    <td><span class="action-icon">🚫</span></td>
+                </tr>
+                
+                <tr data-point="7">
+                    <td class="point-number">7</td>
+                    <td class="description">Pagtanggap sa Concubinage - Maaring tumanggap ng maraming partner (concubinage), lalo na kung single at ligtas; tinutukoy na ang selos ay red flag.</td>
+                    <td><span class="action-icon">💍</span></td>
+                </tr>
+                
+                <tr data-point="8">
+                    <td class="point-number">8</td>
+                    <td class="description">Respeto sa Nanay - Nagpahayag ng respeto sa kanyang ina.</td>
+                    <td><span class="action-icon">👩</span></td>
+                </tr>
+                
+                <tr data-point="9">
+                    <td class="point-number">9</td>
+                    <td class="description">Komplikadong Emosyon - Nakipagtalo tungkol sa pagmamahal, pagkabuntis, at mga banta; nagpahayag ng galit sa mga ex na nag-loko at sa mga third party.</td>
+                    <td><span class="action-icon">😠</span></td>
+                </tr>
+                
+                <tr data-point="10">
+                    <td class="point-number">10</td>
+                    <td class="description">Pagtakwil sa Tradisyonal na Relasyon - Itinuturing ang 1:1 na relasyon bilang "tanga"; nais na maging polygamo habambuhay; tinutukoy ang Solomonn bilang idolo dahil sa maraming asawa.</td>
+                    <td><span class="action-icon">👑</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        let currentUtterance = null;
+
+        // Function to speak text repeatedly
+        function speakRepeatedly(text) {
+            if (currentUtterance) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH';
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Repeat speaking
+            function repeatSpeak() {
+                synth.speak(utterance);
+                utterance.onend = () => {
+                    setTimeout(repeatSpeak, 500); // Wait 0.5 seconds before repeating
+                };
+            }
+            
+            repeatSpeak();
+            currentUtterance = utterance;
+        }
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('tr').forEach(row => {
+            row.addEventListener('click', function(e) {
+                e.stopPropagation();
+                
+                // Reset previous effects
+                document.querySelectorAll('tr').forEach(r => {
+                    r.classList.remove('glow-effect');
+                    r.classList.remove('hue-saturation');
+                });
+                
+                // Apply visual effects to clicked row
+                this.classList.add('glow-effect');
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                    this.classList.add('hue-saturation');
+                }, 2000);
+                
+                // Get description text and speak it
+                const descriptionText = this.querySelector('.description').textContent;
+                speakRepeatedly(descriptionText);
+                
+                // Stop after 10 seconds (or adjust as needed)
+                setTimeout(() => {
+                    if (currentUtterance) {
+                        synth.cancel();
+                    }
+                }, 10000);
+            });
+        });
+
+        // Add hover effects for better UX
+        document.querySelectorAll('tr').forEach(row => {
+            row.addEventListener('mouseenter', function() {
+                if (!this.classList.contains('glow-effect') && !this.classList.contains('hue-saturation')) {
+                    this.style.backgroundColor = '#e8f4fd';
+                }
+            });
+            
+            row.addEventListener('mouseleave', function() {
+                if (!this.classList.contains('glow-effect') && !this.classList.contains('hue-saturation')) {
+                    this.style.backgroundColor = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
